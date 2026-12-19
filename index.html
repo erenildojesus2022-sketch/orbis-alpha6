@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>ORBIS | Inteligência que transforma intenção em realização</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><div class="orb">O</div><div><strong>ORBIS</strong><small>Inteligência que transforma intenção em realização.</small></div></div>
+      <span class="version">ALPHA 6</span>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">SEU ESPAÇO DE IDEIAS</p>
+      <h1>Vamos transformar<br><span>intenção em ação.</span></h1>
+      <p class="sub">Uma assistente em construção, com ferramentas locais e memória sob seu controle.</p>
+    </section>
+    <section class="chat-card">
+      <div class="chat-head"><div><strong>Conversa</strong><small id="status">Motor local conectado</small></div><button id="clear" class="quiet" type="button">Nova conversa</button></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message bot"><b>ORBIS</b><p>Olá! Sou a ORBIS Alpha 6. Posso ajudar com cálculos, ideias, planos, explicações e textos.</p></div>
+      </div>
+      <form id="chat-form" class="composer">
+        <input id="prompt" maxlength="8000" autocomplete="off" placeholder="Escreva sua mensagem..." aria-label="Mensagem">
+        <button type="submit">Enviar</button>
+      </form>
+      <div class="suggestions"><button data-prompt="Quanto é (15 + 5) * 2?">Fazer uma conta</button><button data-prompt="Me ajude a planejar meu projeto">Planejar projeto</button><button data-prompt="Me dê ideias para começar">Gerar ideias</button></div>
+    </section>
+    <section class="memory-card">
+      <div><p class="eyebrow">MEMÓRIA LOCAL</p><h2>Você decide o que fica.</h2><p>Esta versão guarda apenas uma nota que você escrever, neste navegador. Não envie senhas ou dados sensíveis.</p></div>
+      <label class="toggle"><input id="memory-enabled" type="checkbox"><span></span> Ativar memória</label>
+      <textarea id="memory-note" maxlength="500" placeholder="Escreva uma preferência ou contexto que queira guardar..."></textarea>
+      <div class="memory-actions"><button id="save-memory" type="button">Salvar memória</button><button id="delete-memory" class="quiet" type="button">Apagar memória</button><small id="memory-status">Memória desativada.</small></div>
+    </section>
+    <footer>ORBIS Alpha 6 · Protótipo experimental · Ainda não publicado</footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
