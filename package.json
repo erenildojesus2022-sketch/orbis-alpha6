@@ -5,9 +5,11 @@
   "description": "ORBIS Alpha 6 - assistente web local com ferramentas determinísticas e memória consentida no dispositivo",
   "type": "module",
   "scripts": {
-    "start": "node src/server.js",
-    "check": "node --check src/server.js && node --check src/orbis-engine.js && node --check public/app.js",
+    "start": "node server.js",
+    "check": "node --check server.js && node --check orbis-engine.js && node --check app.js",
     "test": "node --test"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }

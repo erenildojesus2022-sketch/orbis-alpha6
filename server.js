@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { ORBISEngine } from "./orbis-engine.js";
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../public");
+const root = path.dirname(fileURLToPath(import.meta.url));
 const engine = new ORBISEngine();
 const windowMs = 60_000;
 const maxRequests = 30;

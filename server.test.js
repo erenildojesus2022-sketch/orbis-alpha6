@@ -4,7 +4,7 @@ import { spawn } from "node:child_process";
 
 test("servidor responde health e chat", async t => {
   const port = 3100 + Math.floor(Math.random() * 500);
-  const child = spawn(process.execPath, ["src/server.js"], { env: { ...process.env, PORT: String(port) }, stdio: "ignore" });
+  const child = spawn(process.execPath, ["server.js"], { env: { ...process.env, PORT: String(port) }, stdio: "ignore" });
   t.after(() => child.kill("SIGTERM"));
   let ready = false;
   for (let i = 0; i < 40; i++) {

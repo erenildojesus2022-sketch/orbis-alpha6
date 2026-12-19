@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { ORBISEngine } from "../src/orbis-engine.js";
+import { ORBISEngine } from "./orbis-engine.js";
 
 const engine = new ORBISEngine();
 test("saudação", () => assert.match(engine.respond("Olá").text, /ORBIS/));
