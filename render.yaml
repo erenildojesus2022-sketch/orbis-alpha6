@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: orbis-alpha6
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: false
